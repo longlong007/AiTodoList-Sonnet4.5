@@ -8,11 +8,6 @@ import { JwtAuthGuard } from '../auth/jwt-auth.guard';
 export class TasksController {
   constructor(private readonly tasksService: TasksService) {}
 
-  @Post()
-  create(@Request() req, @Body() createTaskDto: CreateTaskDto) {
-    return this.tasksService.create(req.user.userId, createTaskDto);
-  }
-
   @Get()
   findAll(@Request() req, @Query() query: QueryTaskDto) {
     return this.tasksService.findAll(req.user.userId, query);

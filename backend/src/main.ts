@@ -7,7 +7,7 @@ async function bootstrap() {
   
   // 启用CORS
   app.enableCors({
-    origin: 'http://localhost:5173',
+    origin: true,
     credentials: true,
   });
   

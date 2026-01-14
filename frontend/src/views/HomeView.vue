@@ -120,9 +120,9 @@
         <el-card class="filter-card">
           <el-space wrap>
             <el-radio-group v-model="filter.completed" @change="loadTasks">
-              <el-radio-button :label="undefined">全部</el-radio-button>
-              <el-radio-button :label="false">进行中</el-radio-button>
-              <el-radio-button :label="true">已完成</el-radio-button>
+              <el-radio-button :value="undefined">全部</el-radio-button>
+              <el-radio-button :value="false">进行中</el-radio-button>
+              <el-radio-button :value="true">已完成</el-radio-button>
             </el-radio-group>
             
             <el-select v-model="filter.sortBy" @change="loadTasks" style="width: 150px">

@@ -3,7 +3,7 @@ import { ElMessage } from 'element-plus'
 import { useAuthStore } from '@/stores/auth'
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'http://localhost:3000',
   timeout: 10000,
 })
 
